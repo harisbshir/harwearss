@@ -1,0 +1,6 @@
+{
+  "name": "Har — Architectural Apparel & Outerwear",
+  "description": "Minimalist outerwear, tailored shirts, pleated trousers, and leather boots in white, grey, and olive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
